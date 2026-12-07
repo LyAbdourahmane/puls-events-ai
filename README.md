@@ -1,4 +1,4 @@
-# 🎉 **Puls-Events AI — Système RAG Culturel (Paris)**
+# 🎉 **Puls-Events AI : Système RAG Culturel (Paris)**
 
 _Recommandations d’événements culturels basées sur OpenAgenda + Mistral + FAISS_
 
